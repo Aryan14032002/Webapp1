@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Leads</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="today.css">
+</head>
+<body>
+<!-- LOADER -->
+<div class="loader-overlay" id="loader">
+  <div class="spinner"></div>
+</div>
+
+<!-- BACKGROUND LAYER (NEVER SCROLLS) -->
+<div class="bg-layer"></div>
+
+<!-- FIXED TOP SECTION (NEVER SCROLLS) -->
+<div class="fixed-top">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="title-section">
+      <h2 class="page-title">My Tasks</h2>
+      <p id="date" class="page-date"></p>
+    </div>
+    <img src="web logo.png" class="logo" alt="Logo">
+  </div>
+
+  <!-- SEARCH + NEW LEAD -->
+  <div class="search-wrap">
+    <input
+      type="text"
+      id="search"
+      placeholder="Search..."
+    >
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdkgZxRO-QlZaaS7D8v0I7EsEKaQDSzbHwxhVFkWKMvIhOGGw/viewform">
+      <button class="new-lead-btn">NEW LEAD</button>
+    </a>
+  </div>
+
+  <!-- FILTER STRIP (NEW DESIGN) -->
+  <div class="filter-strip">
+
+    <!-- FILTER 1: ALL / TODAY / PENDING -->
+    <select id="dateFilter" class="filter-box">
+      <option value="all">All Work</option>
+      <option value="today">Today</option>
+      <option value="pending">Pending</option>
+    </select>
+
+    <!-- FILTER 2: COMPLETED STAGE -->
+    <select id="stageFilter" class="filter-box">
+      <option value="">All Stages</option>
+      <option value="Appointment Fix">Documentation</option>
+      <option value="Intro Meeting">Phone Call</option>
+      <option value="Proposals Shared">Meeting</option>
+    </select>
+
+  </div>
+
+</div>
+
+<!-- SCROLLABLE AREA (ONLY THIS SCROLLS) -->
+<div class="list-wrapper">
+  <div class="pull-indicator" id="pullText"></div>
+  <div id="list"></div>
+</div>
+
+<script src="today.js"></script>
+</body>
+</html>
